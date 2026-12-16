@@ -7,7 +7,7 @@
             if (nums[i] != 0) {
                 nums[index] = nums[i];
                 index++;
-            }
+            } 
         }
  
         // Step 2: fill remaining positions with 0
