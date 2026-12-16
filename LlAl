@@ -1,0 +1,55 @@
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+
+        List<Integer> numbers = new ArrayList<>();
+
+        // 1. add(element) - one parameter
+        numbers.add(10);
+        numbers.add(20);
+        numbers.add(30);
+        numbers.add(20);
+
+        System.out.println(numbers);
+
+        // 2. add(index, element) - two parameters
+        numbers.add(1, 50);
+        System.out.println(numbers);
+
+        // 3. get(index) - one parameter
+        System.out.println(numbers.get(2));
+
+        // 4. set(index, element) - two parameters
+        numbers.set(1, 100);
+        System.out.println(numbers);
+
+        // 5. remove(index) - one parameter
+        numbers.remove(0);
+        System.out.println(numbers);
+ 
+        // 6. remove(element) - by value
+        numbers.remove(Integer.valueOf(20));
+        System.out.println(numbers);
+
+        // 7. contains(element)
+        System.out.println(numbers.contains(30));
+
+        // 8. indexOf(element)
+        System.out.println(numbers.indexOf(20));
+
+        // 9. lastIndexOf(element)
+        System.out.println(numbers.lastIndexOf(20));
+
+        // 10. size()
+        System.out.println(numbers.size());
+
+        // 11. isEmpty()
+        System.out.println(numbers.isEmpty());
+
+        // 12. clear()
+        numbers.clear();
+        System.out.println(numbers);
+    }
+}
