@@ -1,0 +1,11 @@
+Operation	Queue	What happens
+Start	[0]	Add 0
+Poll 0	[]	Check 0's neighbors
+Add 1, 2	[1, 2]	0's neighbors enter queue
+Poll 1	[2]	Check 1's neighbors
+Add 3, 4	[2, 3, 4]	1's neighbors enter queue
+Poll 2	[3, 4]	Check 2's neighbors
+Add 5	[3, 4, 5]	2's neighbor enters queue
+Poll 3	[4, 5]	Check 3's neighbors
+Poll 4	[5]	Check 4's neighbors
+Poll 5	[]	Check 5's neighbors
