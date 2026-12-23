@@ -51,6 +51,22 @@ Sure — **one paragraph, no table**:
 ```java
 boolean[] visited = new boolean[4];
 ```
+The boolean array is stored in a variable named visited, whose type is boolean[][].
+boolean[][] visited = new boolean[3][3];
+
+
+Think of it this way:
+- boolean[][] → type of variable
+- visited → variable name
+- new boolean[3][3] → creates the actual array
+- = → assigns the created array to visited
+So we're NOT storing the array in a single boolean value. We're storing it in a variable that can reference an entire 2D boolean array.
+
+Just like:
+int[] numbers = new int[5];
+
+
+Here, numbers stores a reference to an integer array, not one integer.
 
 **Creates a boolean array object with 4 slots, all initially `false`, and stores its reference in `visited`.**
 
