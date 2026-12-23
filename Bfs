@@ -81,8 +81,10 @@ Finally, we poll `3`, print it, and `graph[3] = {1}`; 1 is already visited, so n
 so the loop stops. **Output: `0 1 2 3`.**
 
 
-Mate ❤️, we call it BFS because of HOW we explore the island.
+List<List<Integer>> graph = new ArrayList<>();
 
+graph.add(Arrays.asList(1, 2)); // inner list 0
+graph.add(Arrays.asList(3, 4)); // inner list 1
 BFS stands for Breadth-First Search.
 
 Forget the code for a moment. Imagine you're standing on one piece of land.
